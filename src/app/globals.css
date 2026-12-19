@@ -7,9 +7,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-geist-sans);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-heading: var(--font-newsreader), Georgia, serif;
 
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -85,64 +86,65 @@
 :root {
   color-scheme: dark;
 
-  /* Base — near-black, not pure black, with a faint cool undertone */
-  --background: oklch(0.135 0.004 264);
-  --foreground: oklch(0.965 0.002 264);
+  /* Base — warm near-black, off-white ink, ONE amber accent */
+  --background: #12100e;
+  --foreground: #f3efe6;
 
-  --card: oklch(0.17 0.005 264);
-  --card-foreground: oklch(0.965 0.002 264);
-  --popover: oklch(0.16 0.005 264);
-  --popover-foreground: oklch(0.965 0.002 264);
+  --card: #1a1714;
+  --card-foreground: #f3efe6;
+  --popover: #1a1714;
+  --popover-foreground: #f3efe6;
 
-  /* Primary = the near-white the UI leans on for high-emphasis surfaces/text */
-  --primary: oklch(0.965 0.002 264);
-  --primary-foreground: oklch(0.145 0.004 264);
+  --primary: #f3efe6;
+  --primary-foreground: #12100e;
 
-  --secondary: oklch(0.22 0.006 264);
-  --secondary-foreground: oklch(0.93 0.003 264);
+  --secondary: #221e1a;
+  --secondary-foreground: #e8e1d5;
 
-  --muted: oklch(0.2 0.006 264);
-  --muted-foreground: oklch(0.62 0.01 264);
+  --muted: #201c18;
+  /* ~6.7:1 contrast against #12100e (passes WCAG AA even for small mono labels) */
+  --muted-foreground: #a69c8f;
 
-  --accent: oklch(0.58 0.19 288);
-  --accent-foreground: oklch(0.98 0.005 288);
+  /* Single amber accent (~8.4:1 contrast against #12100e) */
+  --accent: #e2a04a;
+  --accent-foreground: #12100e;
 
-  --destructive: oklch(0.62 0.21 25);
-  --border: oklch(1 0 0 / 8%);
-  --input: oklch(1 0 0 / 10%);
-  --ring: oklch(0.58 0.19 288 / 55%);
+  --destructive: #d96b52;
+  --border: rgba(243, 239, 230, 0.12);
+  --input: rgba(243, 239, 230, 0.16);
+  --ring: rgba(226, 160, 74, 0.55);
 
-  --chart-1: oklch(0.58 0.19 288);
-  --chart-2: oklch(0.7 0.14 288);
-  --chart-3: oklch(0.5 0.16 288);
-  --chart-4: oklch(0.62 0.01 264);
-  --chart-5: oklch(0.4 0.008 264);
+  --chart-1: #e2a04a;
+  --chart-2: #c98a38;
+  --chart-3: #a6702b;
+  --chart-4: #a69c8f;
+  --chart-5: #5c544a;
 
-  --radius: 0.875rem;
+  --radius: 0.5rem;
 
-  --sidebar: oklch(0.15 0.004 264);
-  --sidebar-foreground: oklch(0.965 0.002 264);
-  --sidebar-primary: oklch(0.58 0.19 288);
-  --sidebar-primary-foreground: oklch(0.98 0.005 288);
-  --sidebar-accent: oklch(0.22 0.006 264);
-  --sidebar-accent-foreground: oklch(0.93 0.003 264);
-  --sidebar-border: oklch(1 0 0 / 8%);
-  --sidebar-ring: oklch(0.58 0.19 288 / 55%);
+  --sidebar: #161310;
+  --sidebar-foreground: #f3efe6;
+  --sidebar-primary: #e2a04a;
+  --sidebar-primary-foreground: #12100e;
+  --sidebar-accent: #221e1a;
+  --sidebar-accent-foreground: #e8e1d5;
+  --sidebar-border: rgba(243, 239, 230, 0.12);
+  --sidebar-ring: rgba(226, 160, 74, 0.55);
 
-  /* Accent scale — Electric Indigo, 50 (lightest) to 900 (darkest) */
-  --accent-50: oklch(0.96 0.02 288);
-  --accent-100: oklch(0.91 0.045 288);
-  --accent-200: oklch(0.83 0.08 288);
-  --accent-300: oklch(0.74 0.12 288);
-  --accent-400: oklch(0.66 0.16 288);
-  --accent-500: oklch(0.58 0.19 288);
-  --accent-600: oklch(0.5 0.19 288);
-  --accent-700: oklch(0.42 0.17 288);
-  --accent-800: oklch(0.34 0.14 288);
-  --accent-900: oklch(0.26 0.1 288);
+  /* Accent scale — Amber */
+  --accent-50: #fdf5e7;
+  --accent-100: #fae6c3;
+  --accent-200: #f3cd8d;
+  --accent-300: #ebb564;
+  --accent-400: #e2a04a;
+  --accent-500: #cc8a34;
+  --accent-600: #a86f25;
+  --accent-700: #82551c;
+  --accent-800: #5c3c14;
+  --accent-900: #3a260d;
 
-  --accent-500-a20: oklch(0.58 0.19 288 / 20%);
-  --accent-500-a15: oklch(0.58 0.19 288 / 15%);
+  --accent-500-a20: rgba(226, 160, 74, 0.2);
+  --accent-500-a15: rgba(226, 160, 74, 0.15);
 }
 
 @layer base {
@@ -151,9 +153,25 @@
   }
   body {
     @apply bg-background text-foreground overflow-x-hidden;
+    font-feature-settings: "kern" 1, "liga" 1;
   }
   html {
     @apply font-sans overflow-x-hidden;
+    background-color: #12100e;
+    color: #f3efe6;
+  }
+}
+
+/* Reduced motion: ensure all story elements are fully visible with no transition lag */
+@media (prefers-reduced-motion: reduce) {
+  .story-reveal,
+  .story-shot-reveal,
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+    animation: none !important;
   }
 }
 
