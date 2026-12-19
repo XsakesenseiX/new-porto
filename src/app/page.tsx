@@ -16,7 +16,7 @@ export default function Home() {
     <StoryShell>
       <Prologue />
       <Ch1Foundations />
-      <Ch2FirstUsers pawcketShot={shots.pawcket} />
+      <Ch2FirstUsers />
       <Ch3Bodyfit bodyfitShot={shots.bodyfit} />
       <Ch4Research />
       <Ch5MazaDeco mazadecoShot={shots.mazadeco} />

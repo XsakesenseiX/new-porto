@@ -169,45 +169,6 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    slug: "pawcket",
-    name: "Pawcket",
-    role: "Web Developer",
-    period: "Oct 2025",
-    status: "live",
-    summary:
-      "A responsive, SEO-optimized company profile site for Pawcket, built with Nuxt.js for server-side rendering and deployed on Vercel.",
-    technologies: ["Nuxt.js", "Vue.js", "SSR", "SEO", "Vercel"],
-    highlights: [
-      { label: "Rendering", value: "Server-side rendered (SSR)" },
-      { label: "Deployment", value: "Vercel, fully managed" },
-    ],
-    problem:
-      "Pawcket needed a company profile site that loads fast and is discoverable in search — a client-rendered SPA would have hurt both initial load time and SEO indexing.",
-    challenge: [
-      "Deliver a fast, crawlable site on a short timeline without sacrificing visual polish.",
-      "Handle the full deployment and hosting lifecycle, not just the build.",
-    ],
-    solution:
-      "Built with Nuxt.js (Vue.js) using server-side rendering so pages are fully formed HTML on first response, which is both faster to first paint and directly crawlable by search engines. Deployed and hosted entirely on Vercel, keeping the operational footprint minimal for a company profile site that doesn't need custom infrastructure.",
-    architecture: [
-      "Nuxt.js SSR rendering for all public pages.",
-      "Vercel-managed deployment pipeline, connected directly to the repository for zero-touch deploys.",
-    ],
-    engineeringDecisions: [
-      {
-        decision: "SSR over static generation or a client-rendered SPA.",
-        rationale:
-          "SSR gave the SEO benefits of server-rendered HTML without the build-time constraints of full static generation, appropriate for a company profile site expected to have minor content updates over time.",
-      },
-    ],
-    outcome: [
-      "Shipped and deployed a production-ready, SEO-friendly company profile site end-to-end, including hosting setup.",
-    ],
-    lessonsLearned: [
-      "Matching rendering strategy to actual content-update frequency and SEO priority — rather than defaulting to whatever's fastest to scaffold — is a decision worth making explicitly per project.",
-    ],
-  },
-  {
     slug: "whatsapp-chatbot",
     name: "WhatsApp Chatbot",
     role: "Programmer",

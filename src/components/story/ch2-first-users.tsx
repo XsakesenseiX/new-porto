@@ -3,14 +3,9 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { BrowserFrame } from "./browser-frame";
 import { ChapterTeaser } from "./chapter-teaser";
 
 gsap.registerPlugin(ScrollTrigger);
-
-interface Ch2FirstUsersProps {
-  pawcketShot: string | null;
-}
 
 const MESSAGES = [
   {
@@ -31,7 +26,7 @@ const MESSAGES = [
   },
 ] as const;
 
-export function Ch2FirstUsers({ pawcketShot }: Ch2FirstUsersProps) {
+export function Ch2FirstUsers() {
   const threadRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -115,29 +110,6 @@ export function Ch2FirstUsers({ pawcketShot }: Ch2FirstUsersProps) {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Beat B: offset Pawcket note + optional screenshot */}
-        <div className="mt-14 ml-auto max-w-3xl md:mt-20">
-          <div data-reveal="text" className="border-l border-accent/60 pl-5 sm:pl-7">
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
-              Oct 2025 · Pawcket · Live
-            </p>
-            <h3 className="mt-2 font-serif text-2xl leading-tight text-foreground sm:text-3xl">
-              First client profile on the public web.
-            </h3>
-            <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-secondary-foreground/90">
-              Built with Nuxt.js server-side rendering so search crawlers receive
-              complete HTML on first paint, deployed end-to-end on Vercel.
-            </p>
-          </div>
-
-          <BrowserFrame
-            src={pawcketShot}
-            alt="Pawcket company profile website screenshot"
-            urlLabel="pawcket · Nuxt.js SSR"
-            className="mt-8"
-          />
         </div>
 
         <ChapterTeaser
