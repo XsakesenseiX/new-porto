@@ -37,8 +37,8 @@ export function Ch6PentaPelita({ pentaShot }: Ch6PentaPelitaProps) {
 
       if (heavy?.length) {
         tl.to(heavy, {
-          opacity: 0.14,
-          y: 12,
+          opacity: 0.36,
+          y: 8,
           stagger: 0.08,
           ease: "power2.out",
         });

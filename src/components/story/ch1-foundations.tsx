@@ -8,11 +8,11 @@ import { ChapterTeaser } from "./chapter-teaser";
 gsap.registerPlugin(ScrollTrigger);
 
 const NODES = [
-  { id: "amikom", x: 110, y: 185, label: "2022 · Amikom", sub: "Computer Eng." },
-  { id: "sec", x: 255, y: 92, label: "Cybersecurity", sub: "Focus track" },
-  { id: "ccna1", x: 380, y: 205, label: "CCNA 1", sub: "Networking" },
-  { id: "ccna2", x: 495, y: 96, label: "CCNA 2", sub: "Routing" },
-  { id: "ccna3", x: 590, y: 210, label: "2024 · CCNA 3", sub: "Enterprise" },
+  { id: "amikom", x: 115, y: 195, label: "2022 · Amikom", sub: "Computer Eng.", above: false },
+  { id: "sec", x: 255, y: 98, label: "Cybersecurity", sub: "Focus track", above: true },
+  { id: "ccna1", x: 375, y: 205, label: "CCNA 1", sub: "Networking", above: false },
+  { id: "ccna2", x: 495, y: 98, label: "CCNA 2", sub: "Routing", above: true },
+  { id: "ccna3", x: 585, y: 205, label: "2024 · CCNA 3", sub: "Enterprise", above: false },
 ] as const;
 
 const EDGES = [
@@ -147,7 +147,7 @@ export function Ch1Foundations() {
                     <circle cx={node.x} cy={node.y} r="3.5" fill="#e2a04a" />
                     <text
                       x={node.x}
-                      y={node.y + 34}
+                      y={node.above ? node.y - 36 : node.y + 34}
                       textAnchor="middle"
                       fill="#f3efe6"
                       fontSize="12"
@@ -157,7 +157,7 @@ export function Ch1Foundations() {
                     </text>
                     <text
                       x={node.x}
-                      y={node.y + 50}
+                      y={node.above ? node.y - 21 : node.y + 50}
                       textAnchor="middle"
                       fill="#a69c8f"
                       fontSize="10.5"
