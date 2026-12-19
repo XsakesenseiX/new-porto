@@ -3,7 +3,7 @@ export const siteConfig = {
   title: "Muhammad Iqbal — Software Engineer",
   headline: ["Software Engineer", "Full Stack Developer", "Cybersecurity Researcher", "DevSecOps Engineer"],
   heroStatement: "I build secure and scalable software.",
-  location: "Indonesia",
+  location: "Jakarta, Indonesia",
   status: "Open to Work",
   email: "iqbal.mulachela.work@gmail.com",
   phone: "+6287885522980",

@@ -13,8 +13,8 @@ export function JsonLd() {
       "Software Engineer and Cybersecurity Researcher building secure, scalable full-stack systems.",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Sleman",
-      addressRegion: "Yogyakarta",
+      addressLocality: "Jakarta",
+      addressRegion: "DKI Jakarta",
       addressCountry: "ID",
     },
     email: siteConfig.email,

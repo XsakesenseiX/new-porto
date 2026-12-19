@@ -78,7 +78,7 @@ export function Epilogue() {
 
         <footer className="mt-12 flex flex-col items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground sm:flex-row">
           <span>© {new Date().getFullYear()} {siteConfig.name}</span>
-          <span>Sleman, Yogyakarta · Indonesia</span>
+          <span>Jakarta · Indonesia</span>
         </footer>
       </div>
     </section>
